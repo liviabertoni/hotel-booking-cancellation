@@ -46,6 +46,19 @@ Because a higher score would not be real. The same algorithm reaches **0.95** wh
 
 ![The same model with different evaluation shortcuts](reports/figures/score_inflation.png)
 
+### How it compares with other projects
+
+The same algorithm, evaluated as other projects with this dataset usually do:
+
+| Evaluation | ROC AUC | Accuracy |
+|---|---|---|
+| Random split, all fields (the usual setup) | **0.96** | 0.89 |
+| Random split, only fields known at booking, plus deposit type | 0.89 | 0.82 |
+| Split by arrival date, only fields known at booking | 0.80 | 0.72 |
+| **This project's test:** also without non-refundable bookings, and only bookings made after go-live | **0.75** | 0.73 |
+
+Public projects usually report between 0.86 and 0.96, so the model is at the same level. What changes is how strict the evaluation is. A [recent study](https://www.researchsquare.com/article/rs-11585608/v1) (preprint) that also splits by date and removes the fields that change after the booking found 0.78 to 0.79.
+
 ## What drives cancellations
 
 ![Cancellation rate by lead time and sales channel](reports/figures/risk_drivers.png)
@@ -55,6 +68,12 @@ Because a higher score would not be real. The same algorithm reaches **0.95** wh
 - **Agency:** among the largest partners, the rate goes from 14% to 40%, useful information for negotiations.
 
 These are associations, not proof of cause.
+
+## Evidence from real hotels
+
+The authors of the dataset [tested a similar system in two hotels](https://doi.org/10.5334/dsj-2019-032) in 2017, with a control group. Overall cancellations fell by about half a percentage point, a difference that was **not statistically significant**, with only about 5% of the bookings contacted.
+
+This is why the recommendation is a pilot with random contacts, and not a full launch: predicting a cancellation is the easier part, changing the guest's mind is the uncertain one.
 
 ## How to read this project
 

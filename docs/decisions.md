@@ -100,6 +100,8 @@ Free stays, stays without nights or guests and one record with an impossible pri
 
 **Reason:** without euros there is no recommendation, but a single number would give false certainty. Three scenarios and a sensitivity table show when the campaign is worth it and when it is not.
 
+**External evidence:** in a [real test in two hotels](https://doi.org/10.5334/dsj-2019-032), the group with the system had 0.5 to 0.6 percentage points fewer cancellations than the control group, without statistical significance. The staff estimated that less than 10% of the contacted guests replied. This makes the conservative scenario (10% success) plausible, not just a formality.
+
 **Cost:** the results are simulated. That is why the final recommendation is a pilot that measures the success rate, the assumption with the most weight.
 
 All values are in [`hotel_cancellation/decision.py`](../hotel_cancellation/decision.py) and can be changed in one place.
