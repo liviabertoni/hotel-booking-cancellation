@@ -1,0 +1,32 @@
+[project]
+name = "hotel-cancellation"
+version = "1.0.0"
+description = "Predicting hotel booking cancellations and turning risk scores into cost-based decisions."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Lívia Bertoni" }]
+dependencies = [
+    "joblib",
+    "lightgbm",
+    "matplotlib",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+]
+
+[project.optional-dependencies]
+dev = ["ipykernel", "nbconvert", "pytest"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["hotel_cancellation"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
