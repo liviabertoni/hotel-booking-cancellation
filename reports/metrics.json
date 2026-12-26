@@ -1,0 +1,30 @@
+{
+  "model": {
+    "average_precision": 0.5041191390536475,
+    "roc_auc": 0.7495172776355876,
+    "brier": 0.17112860778957875
+  },
+  "decision": {
+    "conservative": {
+      "contacted": 12,
+      "contact_rate": 0.0013299346115482657,
+      "precision": 0.75,
+      "recall": 0.0035885167464114833,
+      "net_value": 225.32100000000003
+    },
+    "base": {
+      "contacted": 2173,
+      "contact_rate": 0.24082899257453175,
+      "precision": 0.5250805338242062,
+      "recall": 0.45494417862838915,
+      "net_value": 37737.24100000001
+    },
+    "optimistic": {
+      "contacted": 3910,
+      "contact_rate": 0.4333370275961432,
+      "precision": 0.44987212276214833,
+      "recall": 0.7013556618819776,
+      "net_value": 154914.1654
+    }
+  }
+}
