@@ -1,0 +1,141 @@
+{
+  "validation": {
+    "train_size": 59496,
+    "size": 12142,
+    "models": {
+      "Historical rate": {
+        "average_precision": 0.22055674518201285,
+        "roc_auc": 0.5,
+        "brier": 0.17397665451319103,
+        "mean_risk": 0.2660010757025683,
+        "cancellation_rate": 0.22055674518201285
+      },
+      "Logistic regression": {
+        "average_precision": 0.4239633663631054,
+        "roc_auc": 0.7496670295580218,
+        "brier": 0.1494529436281657,
+        "mean_risk": 0.20002100192941136,
+        "cancellation_rate": 0.22055674518201285
+      },
+      "LightGBM": {
+        "average_precision": 0.4826988430024327,
+        "roc_auc": 0.7760488115176603,
+        "brier": 0.1421929135075362,
+        "mean_risk": 0.20393483960386263,
+        "cancellation_rate": 0.22055674518201285
+      }
+    }
+  },
+  "test": {
+    "train_size": 78026,
+    "size": 9023,
+    "model": {
+      "average_precision": 0.5041191390536475,
+      "roc_auc": 0.7495172776355876,
+      "brier": 0.17112860778957875,
+      "mean_risk": 0.25251400113151573,
+      "cancellation_rate": 0.2779563338135875
+    },
+    "policies": [
+      {
+        "scenario": "conservative",
+        "policy": "Contact everyone",
+        "contacted": 9023,
+        "contact_rate": 1.0,
+        "precision": 0.2779563338135875,
+        "recall": 1.0,
+        "net_value": -130118.11099999999,
+        "low": -140346.75143125,
+        "high": -120330.11791875
+      },
+      {
+        "scenario": "conservative",
+        "policy": "Model, 50% cutoff",
+        "contacted": 402,
+        "contact_rate": 0.04455280948686689,
+        "precision": 0.6268656716417911,
+        "recall": 0.10047846889952153,
+        "net_value": -745.5745000000006,
+        "low": -2804.4722375,
+        "high": 878.7295249999997
+      },
+      {
+        "scenario": "conservative",
+        "policy": "Model, cost-based cutoff",
+        "contacted": 12,
+        "contact_rate": 0.0013299346115482657,
+        "precision": 0.75,
+        "recall": 0.0035885167464114833,
+        "net_value": 225.32100000000003,
+        "low": -333.57469999999995,
+        "high": 700.5109625
+      },
+      {
+        "scenario": "base",
+        "policy": "Contact everyone",
+        "contacted": 9023,
+        "contact_rate": 1.0,
+        "precision": 0.2779563338135875,
+        "recall": 1.0,
+        "net_value": -34506.91609999999,
+        "low": -44630.07555749999,
+        "high": -23144.416792499993
+      },
+      {
+        "scenario": "base",
+        "policy": "Model, 50% cutoff",
+        "contacted": 402,
+        "contact_rate": 0.04455280948686689,
+        "precision": 0.6268656716417911,
+        "recall": 0.10047846889952153,
+        "net_value": 18251.729800000005,
+        "low": 12882.980460000002,
+        "high": 23849.435382500003
+      },
+      {
+        "scenario": "base",
+        "policy": "Model, cost-based cutoff",
+        "contacted": 2173,
+        "contact_rate": 0.24082899257453175,
+        "precision": 0.5250805338242062,
+        "recall": 0.45494417862838915,
+        "net_value": 37737.24100000001,
+        "low": 28392.142485000004,
+        "high": 48027.768592500004
+      },
+      {
+        "scenario": "optimistic",
+        "policy": "Contact everyone",
+        "contacted": 9023,
+        "contact_rate": 1.0,
+        "precision": 0.2779563338135875,
+        "recall": 1.0,
+        "net_value": 119941.93719999999,
+        "low": 93121.39948749996,
+        "high": 151244.26626249996
+      },
+      {
+        "scenario": "optimistic",
+        "policy": "Model, 50% cutoff",
+        "contacted": 402,
+        "contact_rate": 0.04455280948686689,
+        "precision": 0.6268656716417911,
+        "recall": 0.10047846889952153,
+        "net_value": 48939.6829,
+        "low": 36848.41538874999,
+        "high": 61831.27894249999
+      },
+      {
+        "scenario": "optimistic",
+        "policy": "Model, cost-based cutoff",
+        "contacted": 3910,
+        "contact_rate": 0.4333370275961432,
+        "precision": 0.44987212276214833,
+        "recall": 0.7013556618819776,
+        "net_value": 154914.16539999997,
+        "low": 129307.84975124999,
+        "high": 183238.16230999996
+      }
+    ]
+  }
+}
